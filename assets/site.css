@@ -366,6 +366,8 @@ a.pf-v6-c-nav__link[href^="http"]::after { content: none; }
   color: var(--pf-t--global--text--color--regular);
 }
 .card-text p:last-child { margin-bottom: 0; }
+/* The one-sentence summary under the page title on the overview. */
+.page-lede { margin: calc(-1 * var(--pf-t--global--spacer--md)) 0 var(--pf-t--global--spacer--xl) 0; font-size: 1.125rem; }
 
 /* Key/value rows with hairlines, as Cockpit lays out system information. */
 .kv { --pf-v6-c-description-list--RowGap: 0; --pf-v6-c-description-list--m-horizontal__term--width: minmax(0, 11rem); }

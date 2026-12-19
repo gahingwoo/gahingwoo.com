@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CV: Ga Hing Woo (Jiaxing Hu)</title>
-<meta name="description" content="CV of Ga Hing Woo (Jiaxing Hu), firmware and embedded Linux engineer in Auckland. Mainline Linux, OP-TEE and Trusted Firmware-A contributions, each with a link to the record.">
+<meta name="description" content="CV of Ga Hing Woo (Jiaxing Hu), Auckland. I make Rockchip boards run mainline Linux and Windows: UEFI firmware, drivers and NPUs, each line linked to the record.">
 <link rel="canonical" href="https://gahingwoo.com/cv/">
 <link rel="icon" href="/assets/avatar.png?v=f68d7437" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=b347f963">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="CV: Ga Hing Woo (Jiaxing Hu)">
-<meta property="og:description" content="CV of Ga Hing Woo (Jiaxing Hu), firmware and embedded Linux engineer in Auckland. Mainline Linux, OP-TEE and Trusted Firmware-A contributions, each with a link to the record.">
+<meta property="og:description" content="CV of Ga Hing Woo (Jiaxing Hu), Auckland. I make Rockchip boards run mainline Linux and Windows: UEFI firmware, drivers and NPUs, each line linked to the record.">
 <meta property="og:url" content="https://gahingwoo.com/cv/">
 <meta property="og:image" content="https://gahingwoo.com/assets/og-cv.png">
 <meta property="og:image:width" content="1200">
@@ -271,11 +271,22 @@
                 <a href="https://www.linkedin.com/in/ga-hing-woo-906aa7423/">linkedin.com/in/ga-hing-woo-906aa7423</a>
                 <a href="https://orcid.org/0009-0002-0840-8951">orcid.org/0009-0002-0840-8951</a>
               </div>
-              <div class="print-date pf-v6-u-text-color-subtle" style="display:none;font-size:8pt;margin-top:2pt">Content as of 18 December 2026. Sources: gahingwoo.com/evidence &middot; this page: gahingwoo.com/cv</div>
+              <div class="print-date pf-v6-u-text-color-subtle" style="display:none;font-size:8pt;margin-top:2pt">Content as of 19 December 2026. Sources: gahingwoo.com/evidence &middot; this page: gahingwoo.com/cv</div>
             </div>
           </header>
 
-          <p class="cv-summary pf-v6-u-mb-xl">I bring up new Rockchip silicon on mainline software and send the work upstream. Nine of my commits are in the mainline kernel since v7.3-rc1, applied by the IOMMU, Rockchip, networking and NPU driver maintainers. The first OP-TEE port for the RK3576 and a Trusted Firmware-A secure-boot fix are merged. I reverse-engineered the RK3576's NPU from vendor model files to a working driver stack, and when a published result of mine turned out to be wrong I retracted it by name. Kernel work is signed off as Jiaxing Hu; everywhere else I am gahingwoo.</p>
+          <p class="cv-summary pf-v6-u-mb-xl">I make Rockchip boards run mainline Linux and Windows: the UEFI firmware, the drivers and the NPU, sent upstream where upstream will take them. My firmware and drivers install Windows 11 on three RK3576 boards and the RK3566 TaishanPi 1M. Nine of my commits are in the mainline kernel since v7.3-rc1, applied by the IOMMU, Rockchip, networking and NPU driver maintainers. The first OP-TEE port for the RK3576 and a Trusted Firmware-A secure-boot fix are merged. I reverse-engineered the RK3576's NPU from vendor model files to a working driver stack, and when a published result of mine turned out to be wrong I retracted it by name. Kernel work is signed off as Jiaxing Hu; everywhere else I am gahingwoo.</p>
+
+          <section class="cv-section" id="cv-windows-on-arm">
+            <h2 class="section-title">Windows on Arm for Rockchip boards</h2>
+            <ul class="cv-list">
+              <li><a href="/evidence/#edk2">edk2-rk3576</a>: a TianoCore UEFI port for the RK3576 that boots a mainline Fedora 44 desktop on the CM5-IO, Windows 11 on the CM5-IO, the JLCLab (LCKFB) TaishanPi 3M and the Radxa ROCK 4D, and Windows 10 on the CM5-IO and the TaishanPi 3M. Builds for three boards and has run on all three; pinned on the Radxa forum by a Radxa engineer. Work in progress since 15 December: my edk2-rk3588 fork boots Windows 11 on the TaishanPi 4M (RK3588), not yet released. C. <a href="https://github.com/gahingwoo/edk2-rk3576">github.com/gahingwoo/edk2-rk3576</a>, <a href="https://forum.radxa.com/t/uefi-firmware-support-for-rock-4d-rk3576/30790/">forum.radxa.com</a>, <a href="https://github.com/gahingwoo/edk2-rk3588/tree/tspi4m-board">github.com/gahingwoo/edk2-rk3588</a></li>
+              <li><a href="https://github.com/gahingwoo/woa-rockchip/blob/main/docs/boards/tspi1m-windows.md">TaishanPi 1M (RK3566)</a>: Windows 11 on its eMMC since 12 December, with my quartz64_uefi build and the woa-rockchip 0.7.0 drivers; a board-test path, not a release yet.</li>
+              <li><a href="https://github.com/gahingwoo/woa-rockchip">woa-rockchip</a>: Windows 10 and 11 drivers for these boards (eMMC, SD, NVMe, USB, Ethernet, Wi-Fi, Bluetooth, audio, GPIO, video decoder) and a WinPE installer; release 0.7.0. C. <a href="https://github.com/gahingwoo/woa-rockchip">github.com/gahingwoo/woa-rockchip</a></li>
+              <li><a href="/evidence/#wddm-mali-g52">wddm-mali</a>: a Windows driver for the RK3576 Mali-G52, with Mesa's Panfrost as the user-mode half and my own kernel driver. On 13 November the Windows 11 desktop was composed on the Mali on one board, at a frame or two a second; a day later, with the CPU copies measured and removed, at up to 50. Since 24 November it is WDDM 2.0 by default: Direct3D 11 at feature level 10_1, OpenGL 3.1, 2560x1440 at 75 Hz; OpenCL and Vulkan 1.0 since 26 November; Microsoft Edge renders on the GPU since 27 November; since 13 December also on the RK3566 (TaishanPi 1M), its 3.1in screen and HDMI as two displays; work in progress on the RK3588&rsquo;s Mali-G610: on 15 December it ran a first command stream under Windows on a TaishanPi 4M, and on 18 December FurMark, with 4 group resets in six 60 s runs, down from 11 in three. C. <a href="https://github.com/gahingwoo/wddm-mali">github.com/gahingwoo/wddm-mali</a></li>
+              <li><a href="/evidence/#maskrom-studio">Maskrom Studio</a>: a desktop app that writes the UEFI firmware, Armbian or a Windows on Arm install to RK3576 boards and the TaishanPi 1M (RK3566) over USB MaskROM, so Windows goes on without a USB stick. Linked from the Windows on Arm pages in ArmSoM's and Radxa's documentation. TypeScript, Electron. <a href="https://github.com/gahingwoo/maskrom-studio">github.com/gahingwoo/maskrom-studio</a></li>
+            </ul>
+          </section>
 
           <section class="cv-section" id="cv-upstream-contributions-accepted">
             <h2 class="section-title">Upstream contributions, accepted</h2>
@@ -370,7 +381,7 @@
               <li><a href="/evidence/#charsiu">charsiu</a>: an open runtime that matches or beats the vendor's performance on the mainline driver, with no vendor code in the path, on the RK3576, RK3588 and RK3566. Nine models run end to end, Llama-3.2-1B with output identical to the exact CPU arithmetic. On 26 November, on Qwen3-0.6B on a CM5-IO, v0.2.0 at 594 MHz decoded 27 to 28 tokens/s against the vendor's 18.2 to 18.8 at 600 MHz, reached the first token 10% to 21% sooner and decoded 14% to 21% faster than the vendor at 950 MHz, its maximum clock.</li>
               <li><a href="/evidence/#vepu510">VEPU510 encoder</a>: rebase on the DRM/Vulkan-Video split being built for the RK3588 once it lands, as the maintainers advised.</li>
               <li><a href="/evidence/#edk2">edk2-rk3576</a>: a complete, polished UEFI for the RK3576. It boots a mainline Fedora 44 desktop on the CM5-IO today, Windows 11 on the CM5-IO, the TaishanPi 3M and the ROCK 4D, and Windows 10 on the CM5-IO and the TaishanPi 3M; the goal is every board it builds for verified and the platform support upstreamable.</li>
-              <li><a href="/evidence/#wddm-mali-g52">wddm-mali on the Mali-G610</a>: FurMark runs on the RK3588 since 18 December, with 4 group resets in six 60 s runs. I found their cause; the fix waits for a board test. The goal is no resets.</li>
+              <li><a href="/evidence/#wddm-mali-g52">wddm-mali on the Mali-G610</a>: work in progress. FurMark first ran on the RK3588 on 18 December, with 4 group resets in six 60 s runs. I found their cause; the fix waits for a board test. The goal is no resets.</li>
             </ul>
           </section>
 
@@ -388,13 +399,10 @@
             <h2 class="section-title">Selected projects</h2>
             <ul class="cv-list">
               <li><a href="/evidence/#charsiu">charsiu</a>: an LLM runtime that talks to the mainline NPU driver directly, no Mesa and no vendor runtime, on the RK3576, RK3588 and RK3566. Nine models run end to end at four bits, Llama-3.2-1B with output identical to the exact CPU arithmetic, plus a vision tower, Whisper and CLIP on the same primitives. Ported to Windows on 24 November: Llama-3.2-1B Q8 at 14 to 16 tokens/s decode. C. <a href="https://github.com/gahingwoo/charsiu">github.com/gahingwoo/charsiu</a>, <a href="https://github.com/gahingwoo/woa-rockchip-npu">github.com/gahingwoo/woa-rockchip-npu</a></li>
-              <li><a href="/evidence/#edk2">edk2-rk3576</a>: a TianoCore UEFI port for the RK3576 that boots a mainline Fedora 44 desktop on the CM5-IO, Windows 11 on the CM5-IO, the JLCLab (LCKFB) TaishanPi 3M and the Radxa ROCK 4D, and Windows 10 on the CM5-IO and the TaishanPi 3M. Builds for three boards and has run on all three; pinned on the Radxa forum by a Radxa engineer. Since 15 December my edk2-rk3588 fork also boots Windows 11 on the TaishanPi 4M (RK3588). C. <a href="https://github.com/gahingwoo/edk2-rk3576">github.com/gahingwoo/edk2-rk3576</a>, <a href="https://forum.radxa.com/t/uefi-firmware-support-for-rock-4d-rk3576/30790/">forum.radxa.com</a>, <a href="https://github.com/gahingwoo/edk2-rk3588/tree/tspi4m-board">github.com/gahingwoo/edk2-rk3588</a></li>
-              <li><a href="/evidence/#wddm-mali-g52">wddm-mali</a>: a Windows driver for the RK3576 Mali-G52, with Mesa's Panfrost as the user-mode half and my own kernel driver. On 13 November the Windows 11 desktop was composed on the Mali on one board, at a frame or two a second; a day later, with the CPU copies measured and removed, at up to 50. Since 24 November it is WDDM 2.0 by default: Direct3D 11 at feature level 10_1, OpenGL 3.1, 2560x1440 at 75 Hz; OpenCL and Vulkan 1.0 since 26 November; Microsoft Edge renders on the GPU since 27 November; since 13 December also on the RK3566 (TaishanPi 1M), its 3.1in screen and HDMI as two displays; on 15 December the RK3588&rsquo;s Mali-G610 ran a first command stream under Windows on a TaishanPi 4M, and on 18 December FurMark, with 4 group resets in six 60 s runs, down from 11 in three. C. <a href="https://github.com/gahingwoo/wddm-mali">github.com/gahingwoo/wddm-mali</a></li>
               <li><a href="/evidence/#kiln">kiln</a>: local LLM and vision inference on the RK3576 NPU against a mainline kernel, using the vendor driver out of tree as a stopgap. Subject of a step-by-step tutorial in Radxa's official documentation. <a href="https://github.com/gahingwoo/kiln">github.com/gahingwoo/kiln</a>, <a href="https://docs.radxa.com/en/rock4/rock4d/application-dev/npu/kiln">docs.radxa.com</a></li>
               <li><a href="/evidence/#rp2350">rp2350-tz-tee</a>: a minimal TrustZone-M Secure/Non-Secure example on the RP2350, with the SecureFault verified over SWD rather than trusted from source. C. <a href="https://github.com/gahingwoo/rp2350-tz-tee">github.com/gahingwoo/rp2350-tz-tee</a></li>
               <li><a href="https://sbc-mainline.gahingwoo.com">SBC Mainline</a>: for each Arm board with a device tree in mainline Linux (830 on 3 December), which features the tree describes at each release since v6.1, and how Armbian's and OpenWrt's kernels differ, with their patches followed to the mailing lists and linux-next. Regenerated from the kernel, Armbian and OpenWrt source by CI twice a day. Python. <a href="https://github.com/gahingwoo/sbc-mainline-status">github.com/gahingwoo/sbc-mainline-status</a></li>
               <li><a href="/evidence/#soc-consistency">SoC-Consistency</a>: static analysis of devicetree power trees, rule packs for five chip families, runs in CI. On PyPI; packaged into Arch Linux by an unaffiliated maintainer. Python. <a href="https://github.com/gahingwoo/SoC-Consistency">github.com/gahingwoo/SoC-Consistency</a></li>
-              <li><a href="/evidence/#maskrom-studio">Maskrom Studio</a>: a desktop app that writes the UEFI firmware, Armbian or a Windows on Arm install to RK3576 boards and the TaishanPi 1M (RK3566) over USB MaskROM, so Windows goes on without a USB stick. Linked from the Windows on Arm pages in ArmSoM's and Radxa's documentation. TypeScript, Electron. <a href="https://github.com/gahingwoo/maskrom-studio">github.com/gahingwoo/maskrom-studio</a></li>
               <li><a href="/evidence/#rkdeveloptool-gui">RKDevelopTool-GUI</a>: a Qt front end for Rockchip flashing on macOS and Linux. In the Arch AUR and on its own page in Radxa's documentation. Python, PySide6. <a href="https://github.com/gahingwoo/RKDevelopTool-GUI">github.com/gahingwoo/RKDevelopTool-GUI</a>, <a href="https://docs.radxa.com/en/template/module/radxa-os/low-level-dev/rkdeveloptool-gui">docs.radxa.com</a></li>
               <li><a href="/evidence/#lore-enhancer">lore-enhancer</a>: a browser extension that turns lore.kernel.org's raw patch pages into a mail-client view. JavaScript. <a href="https://github.com/gahingwoo/lore-enhancer">github.com/gahingwoo/lore-enhancer</a></li>
             </ul>
@@ -432,7 +440,7 @@
           </section>
 
           <footer class="cv-foot">
-            <span>Content as of 18 December 2026. Sources: gahingwoo.com/evidence</span>
+            <span>Content as of 19 December 2026. Sources: gahingwoo.com/evidence</span>
             <span>gahingwoo.com/cv</span>
           </footer>
           </div>

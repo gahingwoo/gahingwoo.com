@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ga Hing Woo (Jiaxing Hu)</title>
-<meta name="description" content="Firmware and embedded Linux engineer in Auckland. Nine commits in the mainline kernel since v7.3-rc1, the first OP-TEE port for the RK3576, and an NPU brought up from nothing, each linked to its public record.">
+<meta name="description" content="I make Rockchip boards run mainline Linux and Windows: UEFI firmware, drivers and NPUs. Windows 11 on four Rockchip boards, nine commits in mainline Linux, an NPU brought up from nothing, each linked to its public record.">
 <link rel="canonical" href="https://gahingwoo.com/">
 <link rel="icon" href="/assets/avatar.png?v=f68d7437" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=b347f963">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Ga Hing Woo (Jiaxing Hu)">
-<meta property="og:description" content="Firmware and embedded Linux engineer in Auckland. Nine commits in the mainline kernel since v7.3-rc1, the first OP-TEE port for the RK3576, and an NPU brought up from nothing, each linked to its public record.">
+<meta property="og:description" content="I make Rockchip boards run mainline Linux and Windows: UEFI firmware, drivers and NPUs. Windows 11 on four Rockchip boards, nine commits in mainline Linux, an NPU brought up from nothing, each linked to its public record.">
 <meta property="og:url" content="https://gahingwoo.com/">
 <meta property="og:image" content="https://gahingwoo.com/assets/og-home.png">
 <meta property="og:image:width" content="1200">
@@ -44,7 +44,7 @@
   "affiliation": { "@type": "EducationalOrganization", "name": "Mount Albert Grammar School" },
   "address": { "@type": "PostalAddress", "addressLocality": "Auckland", "addressCountry": "NZ" },
   "sameAs": ["https://github.com/gahingwoo", "https://www.linkedin.com/in/ga-hing-woo-906aa7423/", "https://orcid.org/0009-0002-0840-8951", "https://blog.gahingwoo.com"],
-  "knowsAbout": ["Linux kernel", "Rockchip RK3576", "OP-TEE", "Trusted Firmware-A", "UEFI", "TrustZone", "Neural processing units"]
+  "knowsAbout": ["Linux kernel", "Windows on Arm", "Rockchip RK3576", "OP-TEE", "Trusted Firmware-A", "UEFI", "TrustZone", "Neural processing units"]
 }
 </script>
 <link rel="stylesheet" href="/assets/patternfly/patternfly-site.css?v=239b8159">
@@ -143,6 +143,8 @@
                 <div class="pf-v6-c-jump-links__label">On this page</div>
               </div>
               <ul class="pf-v6-c-jump-links__list" role="list" aria-labelledby="jump-header" id="jump-list">
+              <li class="pf-v6-c-jump-links__item"><span class="pf-v6-c-jump-links__link"><a class="pf-v6-c-button pf-m-link" href="#flagship"><span class="pf-v6-c-button__text"><span class="pf-v6-c-jump-links__link-text">Flagship work</span></span></a></span></li>
+              <li class="pf-v6-c-jump-links__item"><span class="pf-v6-c-jump-links__link"><a class="pf-v6-c-button pf-m-link" href="#windows-on-arm"><span class="pf-v6-c-button__text"><span class="pf-v6-c-jump-links__link-text">Windows on Arm</span></span></a></span></li>
               <li class="pf-v6-c-jump-links__item"><span class="pf-v6-c-jump-links__link"><a class="pf-v6-c-button pf-m-link" href="#about"><span class="pf-v6-c-button__text"><span class="pf-v6-c-jump-links__link-text">About</span></span></a></span></li>
               <li class="pf-v6-c-jump-links__item"><span class="pf-v6-c-jump-links__link"><a class="pf-v6-c-button pf-m-link" href="#in-mainline-linux"><span class="pf-v6-c-button__text"><span class="pf-v6-c-jump-links__link-text">In mainline Linux</span></span></a></span></li>
               <li class="pf-v6-c-jump-links__item"><span class="pf-v6-c-jump-links__link"><a class="pf-v6-c-button pf-m-link" href="#firmware-and-trusted-execution"><span class="pf-v6-c-button__text"><span class="pf-v6-c-jump-links__link-text">Firmware and trusted execution</span></span></a></span></li>
@@ -160,7 +162,32 @@
             <h1 class="page-title" id="page-title">Ga Hing Woo (Jiaxing Hu) <span class="subtitle">Year 13 student, Mount Albert Grammar School, Auckland</span></h1>
             <a class="pf-v6-c-button pf-m-secondary" href="/cv/"><span class="pf-v6-c-button__text">View CV</span></a>
           </div>
+          <p class="card-lede page-lede">I make Rockchip boards run mainline Linux and Windows: the UEFI firmware, the drivers and the NPU, sent upstream where upstream will take them.</p>
           <div class="pf-v6-l-gallery pf-m-gutter home-cards">
+<div class="pf-v6-c-card " id="flagship">
+  <div class="pf-v6-c-card__title"><h2 class="pf-v6-c-card__title-text">Flagship work</h2></div>
+  <div class="pf-v6-c-card__body"><p class="card-lede">Three pieces of work, each with the record behind it. The full list follows.</p>
+<dl class="pf-v6-c-description-list pf-m-horizontal-on-sm kv">
+<div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">Windows on Arm</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#windows-on-arm">Windows for Rockchip boards: UEFI firmware, drivers, Maskrom Studio</a><span class="meta">My firmware and drivers install Windows 11 on three RK3576 boards and the RK3566 TaishanPi 1M, with a GPU driver of my own; CNX Software covered it, and ArmSoM and Radxa link to it from their docs.</span></div></dd></div>
+<div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">Mainline Linux</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#mainline-linux">Rockchip support in mainline Linux and Armbian</a><span class="meta">Nine commits in mainline since v7.3-rc1, applied by the IOMMU, Rockchip, networking and NPU driver maintainers, and Armbian board maintainer for the ArmSoM CM5-IO and the TaishanPi 3M.</span></div></dd></div>
+<div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">NPU</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#npu-series">The RK3576 and RK3566 NPU on the mainline driver</a><span class="meta">Brought up from vendor model files to the mainline rocket driver: PATCH v18 under review with Reviewed-by &times;10, three fixes in v7.4-rc4, and charsiu decoding Qwen3-0.6B at 27 to 28 tokens/s against the vendor runtime&rsquo;s 18.2 to 18.8.</span></div></dd></div>
+</dl></div>
+  <div class="pf-v6-c-card__footer"><a href="/evidence/">The full record, in the evidence appendix</a></div>
+</div>
+<div class="pf-v6-c-card " id="windows-on-arm">
+  <div class="pf-v6-c-card__title"><h2 class="pf-v6-c-card__title-text">Windows on Arm for Rockchip boards</h2></div>
+  <div class="pf-v6-c-card__body"><p class="card-lede">Windows on Arm needs firmware that speaks UEFI and ACPI, then a driver for every part of the board. None of that existed for these Rockchip chips. I wrote the firmware, the drivers, a GPU driver and an installer. CNX Software, WindowsForum and AmeriDroid covered it, and ArmSoM and Radxa link to it in their docs.</p>
+<dl class="pf-v6-c-description-list pf-m-horizontal-on-sm kv">
+<div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">UEFI</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#edk2">edk2-rk3576</a><span class="meta">Windows 11 on the ArmSoM CM5-IO, the JLCLab (LCKFB) TaishanPi 3M and the Radxa ROCK 4D, Windows 10 on the CM5-IO and the TaishanPi 3M. Release 0.6.2.</span></div></dd></div>
+<div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">TaishanPi 1M</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="https://github.com/gahingwoo/woa-rockchip/blob/main/docs/boards/tspi1m-windows.md">Windows 11 on the RK3566</a><span class="meta">Since 12 December, on its eMMC, with my quartz64_uefi build and the woa-rockchip 0.7.0 drivers; the GPU drives its 3.1in screen and HDMI as two displays. A board-test path, not a release yet.</span></div></dd></div>
+<div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">Drivers</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="https://github.com/gahingwoo/woa-rockchip">woa-rockchip</a><span class="meta">eMMC, SD, NVMe, USB, Ethernet, Wi-Fi, Bluetooth, audio, GPIO and the video decoder, for Windows 10 and 11, and a WinPE installer. Release 0.7.0.</span></div></dd></div>
+<div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">GPU</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#wddm-mali-g52">wddm-mali, a Windows driver for the Mali-G52</a><span class="meta">WDDM 2.0 by default since 24 November: Direct3D 10_1, OpenGL 3.1, 2560x1440 at 75 Hz. Edge renders on the GPU since 27 November, and since 13 December it runs on the RK3566 too.</span></div></dd></div>
+<div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">NPU</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="https://github.com/gahingwoo/woa-rockchip-npu">woa-rockchip-npu</a><span class="meta">A Windows driver for the RK3576 NPU. charsiu runs on it: Llama-3.2-1B at 14 to 16 tokens/s.</span></div></dd></div>
+<div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">Installer</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#maskrom-studio">Maskrom Studio</a><span class="meta">Installs Windows, the UEFI firmware or Armbian from a PC over USB MaskROM, with no USB stick. Linked from ArmSoM&rsquo;s and Radxa&rsquo;s Windows on Arm pages.</span></div></dd></div>
+<div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">TaishanPi 4M</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#edk2">RK3588: work in progress</a><span class="meta">Since 15 December my edk2-rk3588 fork boots Windows 11 on it. On 18 December FurMark first ran on its Mali-G610 under Windows, with 4 group resets in six 60 s runs; the fix waits for a board test. Not finished, not released.</span></div></dd></div>
+</dl></div>
+  <div class="pf-v6-c-card__footer"><a href="/evidence/#windows-on-arm">View the Windows on Arm record</a></div>
+</div>
 <div class="pf-v6-c-card " id="about">
   <div class="pf-v6-c-card__title"><h2 class="pf-v6-c-card__title-text">About</h2></div>
   <div class="pf-v6-c-card__body"><div class="card-text">
@@ -188,12 +215,12 @@
 </div>
 <div class="pf-v6-c-card " id="firmware-and-trusted-execution">
   <div class="pf-v6-c-card__title"><h2 class="pf-v6-c-card__title-text">Firmware and trusted execution</h2></div>
-  <div class="pf-v6-c-card__body"><p class="card-lede">Firmware is the code that runs before the operating system starts. A trusted execution environment is a sealed-off part of the chip that keeps holding keys and fingerprints even if the operating system itself is broken into. This chip had no such environment until the port below, which the project that maintains the standard reviewed and merged. The rest is secure boot, the same kind of isolation on a second chip, and firmware that boots an ordinary Fedora desktop.</p>
+  <div class="pf-v6-c-card__body"><p class="card-lede">Firmware is the code that runs before the operating system starts. A trusted execution environment is a sealed-off part of the chip that keeps holding keys and fingerprints even if the operating system itself is broken into. This chip had no such environment until the port below, which the project that maintains the standard reviewed and merged. The rest is secure boot, the same kind of isolation on a second chip, and firmware that boots an ordinary Fedora desktop and Windows.</p>
 <dl class="pf-v6-c-description-list pf-m-horizontal-on-sm kv">
 <div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">OP-TEE</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#optee">First RK3576 platform port</a><span class="meta">Merged. Reviewed-by Cherry Embedded Solutions; run by Flipper Devices on Flipper One, 35,681 subtests, zero failures.</span></div></dd></div>
 <div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">Trusted Firmware-A</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#tfa">Redundant secure-boot override removed</a><span class="meta">Merged. Reviewed by engineers at STMicroelectronics, Arm and Rockchip.</span></div></dd></div>
 <div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">RP2350</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#rp2350">TrustZone-M isolation example</a><span class="meta">SecureFault verified over SWD rather than trusted from source.</span></div></dd></div>
-<div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">UEFI</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#edk2">edk2-rk3576</a><span class="meta">Boots a mainline Fedora 44 desktop on the CM5-IO, Windows 11 on the CM5-IO, the TaishanPi 3M and the ROCK 4D, and Windows 10 on the CM5-IO and the TaishanPi 3M; pinned on the Radxa forum by a Radxa engineer. Since 15 December my edk2-rk3588 fork boots Windows 11 on the TaishanPi 4M (RK3588).</span></div></dd></div>
+<div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">UEFI</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#edk2">edk2-rk3576</a><span class="meta">Boots a mainline Fedora 44 desktop on the CM5-IO, and Windows on three boards (see <a href="#windows-on-arm">Windows on Arm</a>); pinned on the Radxa forum by a Radxa engineer.</span></div></dd></div>
 </dl></div>
   <div class="pf-v6-c-card__footer"><a href="/evidence/#merged-upstream">View the merged firmware work</a></div>
 </div>
@@ -216,8 +243,7 @@
 <div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">Mesa</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#mesa-mr">Depthwise, pointwise and image-input convolutions</a><span class="meta">!43804 covers one regular convolution on purpose. The layer types MobileNet is actually built from follow in later series.</span></div></dd></div>
 <div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">charsiu</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#charsiu">An open runtime that matches or beats the vendor's</a><span class="meta">Runs on the RK3576, RK3588 and RK3566 on the mainline driver. Nine models run end to end, and on Llama-3.2-1B the output is identical to the exact CPU arithmetic. On 26 November, on Qwen3-0.6B on a CM5-IO, v0.2.0 at 594 MHz decoded 27 to 28 tokens/s against the vendor's 18.2 to 18.8 at 600 MHz, and beat the vendor at its maximum 950 MHz: first token 10% to 21% sooner, decode 14% to 21% faster. The goal is at or above the closed stack everywhere, with no vendor code in the path.</span></div></dd></div>
 <div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">Video encoder</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#vepu510">Rebase the VEPU510 driver on the DRM/Vulkan-Video split</a><span class="meta">The stateful V4L2 interface was abandoned on the maintainers' advice; the driver returns once the RK3588 split it will sit on has landed.</span></div></dd></div>
-<div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">UEFI</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#edk2">A complete UEFI for the RK3576</a><span class="meta">edk2-rk3576 boots a mainline Fedora 44 desktop on the CM5-IO today, Windows 11 on the CM5-IO, the TaishanPi 3M and the ROCK 4D, and Windows 10 on the CM5-IO and the TaishanPi 3M. The goal is a full, polished firmware: every board it builds for verified, and the platform support upstreamable.</span></div></dd></div>
-<div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">Windows GPU</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#wddm-mali-g52">A Windows driver for the Mali-G52</a><span class="meta">On 13 November the Windows 11 desktop was composed on the Mali, on one board, at a frame or two a second. Since 24 November it is a WDDM 2.0 driver by default: Direct3D 10_1, OpenGL 3.1, GPU load in Task Manager, 2560x1440 at 75 Hz. On 26 November OpenCL and Vulkan 1.0 ran on the board too, and on 27 November Edge rendered on the GPU. On 13 December it ran on the RK3566 too, on a TaishanPi 1M, with its 3.1in screen and HDMI as two displays. On 15 December the RK3588&rsquo;s Mali-G610 ran its first command stream under Windows, on a TaishanPi 4M; on 18 December FurMark ran on it, 4 group resets in six 60 s runs, their cause found and the fix not yet tested on the board.</span></div></dd></div>
+<div class="pf-v6-c-description-list__group"><dt class="pf-v6-c-description-list__term"><span class="pf-v6-c-description-list__text">UEFI</span></dt><dd class="pf-v6-c-description-list__description"><div class="pf-v6-c-description-list__text"><a href="/evidence/#edk2">A complete UEFI for the RK3576</a><span class="meta">edk2-rk3576 boots Fedora 44 and Windows today (see <a href="#windows-on-arm">Windows on Arm</a>). The goal is a full, polished firmware: every board it builds for verified, and the platform support upstreamable.</span></div></dd></div>
 </dl></div>
   <div class="pf-v6-c-card__footer"><a href="/evidence/#under-review">Follow the threads</a></div>
 </div>
@@ -285,6 +311,7 @@
               <div class="pf-v6-l-grid__item pf-m-6-col-on-sm pf-m-3-col-on-lg">
                 <p class="foot-title">The record</p>
                 <nav aria-label="The record">
+                  <a href="/evidence/#windows-on-arm">Windows on Arm</a>
                   <a href="/evidence/#mainline-linux">In mainline Linux</a>
                   <a href="/evidence/#merged-upstream">Firmware and trusted execution</a>
                   <a href="/evidence/#under-review">Under review</a>
@@ -307,8 +334,8 @@
                   <img class="foot-mark" src="/assets/avatar.png?v=f68d7437" width="420" height="420" alt="" loading="lazy">
                   <span class="foot-name">Ga Hing Woo (Jiaxing Hu)</span>
                 </span>
-                <p class="foot-about">Auckland, New Zealand. Firmware, trusted execution, and the
-                  parts of Linux that talk to hardware.</p>
+                <p class="foot-about">Auckland, New Zealand. Rockchip boards on mainline Linux and
+                  Windows: firmware, drivers and NPUs.</p>
                 <address>
                   <a href="mailto:gahing@gahingwoo.com">gahing@gahingwoo.com</a><br>
                   Write about any of it, including to say that something here is wrong.
