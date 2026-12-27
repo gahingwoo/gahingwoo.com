@@ -576,3 +576,13 @@ html.pf-v6-theme-dark .credit-badge__label { fill: var(--pf-t--global--text--col
   .entry.is-folded .entry-desc::after { display: none; }
   .entry-more { display: none; }
 }
+
+/* The few lines at the top of the About card. */
+.creed {
+  border-inline-start: var(--pf-t--global--border--width--strong) solid var(--pf-t--global--border--color--default);
+  padding-inline-start: var(--pf-t--global--spacer--md);
+  margin-block-end: var(--pf-t--global--spacer--lg);
+}
+.creed p { margin-block: 0 var(--pf-t--global--spacer--sm); color: var(--pf-t--global--text--color--subtle); }
+.creed p:last-child { margin-block-end: 0; }
+.creed .creed-lead { color: var(--pf-t--global--text--color--regular); }
